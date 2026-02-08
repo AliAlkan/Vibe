@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Evolve Agent UI</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">
+            <span class="brand-orbit"></span>
+          </div>
+          <div class="brand-name">
+            <span class="brand-title">Evolve</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <button class="nav-item" type="button">
+            <span class="nav-icon"></span>
+            <span>New chat</span>
+          </button>
+          <button class="nav-item" type="button">
+            <span class="nav-icon"></span>
+            <span>Chats</span>
+          </button>
+          <button class="nav-item" type="button">
+            <span class="nav-icon"></span>
+            <span>Quick Agents</span>
+          </button>
+          <button class="nav-item active" type="button">
+            <span class="nav-icon"></span>
+            <span>Agents</span>
+          </button>
+          <button class="nav-item" type="button">
+            <span class="nav-icon"></span>
+            <span>Knowledge</span>
+          </button>
+          <button class="nav-item" type="button">
+            <span class="nav-icon"></span>
+            <span>Personas</span>
+          </button>
+          <button class="nav-item" type="button">
+            <span class="nav-icon"></span>
+            <span>Lists</span>
+          </button>
+          <button class="nav-item" type="button">
+            <span class="nav-icon"></span>
+            <span>Plans</span>
+          </button>
+          <button class="nav-item" type="button">
+            <span class="nav-icon"></span>
+            <span>Data Sources</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-section">
+          <div class="section-title">Today</div>
+          <div class="section-list">
+            <div class="section-item">Predicting Turnover: Regr...</div>
+            <div class="section-item">Enhancing Academic Writi...</div>
+            <div class="section-item">Footnotes and Frameworks</div>
+          </div>
+        </div>
+
+        <div class="sidebar-section">
+          <div class="section-title">Yesterday</div>
+          <div class="section-list">
+            <div class="section-item">Methodological Framewor...</div>
+            <div class="section-item">Enhancing Academic Writi...</div>
+            <div class="section-item">Designing a Rigorous Kno...</div>
+            <div class="section-item">Ethics and Integrity in A...</div>
+            <div class="section-item">Methodological Framewor...</div>
+            <div class="section-item">Enhancing Academic Writi...</div>
+            <div class="section-item">Designing a Rigorous Kno...</div>
+          </div>
+        </div>
+
+        <button class="collapse-btn" type="button">
+          <span class="collapse-icon"></span>
+          Collapse sidebar
+        </button>
+      </aside>
+
+      <div class="main-panel">
+        <header class="top-bar">
+          <div class="top-tabs">
+            <button type="button" class="tab active">Dashboard</button>
+            <button type="button" class="tab">App Store</button>
+          </div>
+          <div class="top-actions">
+            <div class="search-field">
+              <span class="search-icon"></span>
+              <input placeholder="Search..." />
+            </div>
+            <div class="avatar">AP</div>
+          </div>
+        </header>
+
+        <main class="content">
+          <section class="hero">
+            <p class="eyebrow">Hand this off to an agent</p>
+            <div class="agent-row">
+              <div class="agent-config">
+                <div class="agent-pill dropdown-toggle" data-dropdown="agent-list" role="button" aria-expanded="false">
+                  <span class="agent-icon">A</span>
+                  EvoResearcher
+                  <span class="pill-caret"></span>
+                </div>
+                <div class="dropdown-panel" id="agent-list">
+                  <div class="dropdown-search">
+                    <span class="search-icon"></span>
+                    <input type="text" placeholder="Search agents" />
+                  </div>
+                  <div class="dropdown-items">
+                    <button class="dropdown-item active" type="button" data-value="EvoResearcher">
+                      <span class="dropdown-icon">ER</span>
+                      <div>
+                        <div class="dropdown-title">EvoResearcher</div>
+                        <div class="dropdown-sub">A focused helper for end-to-end research.</div>
+                      </div>
+                      <span class="dropdown-check"></span>
+                    </button>
+                    <button class="dropdown-item" type="button" data-value="Course Designer">
+                      <span class="dropdown-icon">CD</span>
+                      <div>
+                        <div class="dropdown-title">Course Designer</div>
+                        <div class="dropdown-sub">Designs courses from outcomes to activities to assessment.</div>
+                      </div>
+                    </button>
+                    <button class="dropdown-item" type="button" data-value="EvoCoder">
+                      <span class="dropdown-icon">EC</span>
+                      <div>
+                        <div class="dropdown-title">EvoCoder</div>
+                        <div class="dropdown-sub">Writes and fixes code with tests and docs.</div>
+                      </div>
+                    </button>
+                    <button class="dropdown-item" type="button" data-value="EvoBuilder">
+                      <span class="dropdown-icon">EB</span>
+                      <div>
+                        <div class="dropdown-title">EvoBuilder</div>
+                        <div class="dropdown-sub">Creates and submits reports on GitHub.</div>
+                      </div>
+                    </button>
+                    <button class="dropdown-item" type="button" data-value="Jira Ticket Agent">
+                      <span class="dropdown-icon">JT</span>
+                      <div>
+                        <div class="dropdown-title">Jira Ticket Agent</div>
+                        <div class="dropdown-sub">Tracks and updates Jira tickets.</div>
+                      </div>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="agent-pill small">GPT 5</div>
+              <div class="agent-pill small">
+                <span class="flow-icon"></span>
+                Main
+              </div>
+              <button class="primary-btn" type="button">
+                <span class="play-icon"></span>
+                Start a run
+              </button>
+            </div>
+          </section>
+
+          <section class="recents">
+            <div class="recents-header">
+              <div>
+                <h2>Recents</h2>
+                <div class="inline-search">
+                  <span class="search-icon"></span>
+                  <input placeholder="Search" />
+                </div>
+              </div>
+              <div class="filter-row">
+                <button type="button" class="chip">
+                  Agent
+                  <span class="chip-caret"></span>
+                </button>
+                <button type="button" class="chip">
+                  Status
+                  <span class="chip-caret"></span>
+                </button>
+                <button type="button" class="chip">
+                  Recently...
+                  <span class="chip-caret"></span>
+                </button>
+                <button type="button" class="view-toggle active" aria-label="Grid view"></button>
+                <button type="button" class="view-toggle" aria-label="List view"></button>
+              </div>
+            </div>
+
+            <div class="table">
+              <div class="table-head">
+                <div class="table-cell checkbox">
+                  <input type="checkbox" />
+                </div>
+                <div class="table-cell name">Name</div>
+                <div class="table-cell agent">Agent</div>
+                <div class="table-cell created">Created</div>
+                <div class="table-cell status">Status</div>
+                <div class="table-cell options"></div>
+              </div>
+
+              <div class="table-row">
+                <div class="table-cell checkbox"><input type="checkbox" /></div>
+                <div class="table-cell name">Methodological Frameworks</div>
+                <div class="table-cell agent">
+                  <span class="badge"><span class="badge-icon"></span>Researcher</span>
+                </div>
+                <div class="table-cell created">6 Jul 2024</div>
+                <div class="table-cell status"><span class="status-pill pending">Thread initialization</span></div>
+                <div class="table-cell options"><span class="dots">...</span></div>
+              </div>
+
+              <div class="table-row">
+                <div class="table-cell checkbox"><input type="checkbox" /></div>
+                <div class="table-cell name">Identifying Gaps in the Existing Literature</div>
+                <div class="table-cell agent">
+                  <span class="badge"><span class="badge-icon"></span>Researcher</span>
+                </div>
+                <div class="table-cell created">6 Jul 2024</div>
+                <div class="table-cell status"><span class="status-pill pending">Section 4 writing</span></div>
+                <div class="table-cell options"><span class="dots">...</span></div>
+              </div>
+
+              <div class="table-row">
+                <div class="table-cell checkbox"><input type="checkbox" /></div>
+                <div class="table-cell name">Predicting Turnover: Regression Experiment #4</div>
+                <div class="table-cell agent">
+                  <span class="badge"><span class="badge-icon"></span>Researcher</span>
+                </div>
+                <div class="table-cell created">6 Jul 2024</div>
+                <div class="table-cell status"><span class="status-pill pending">Assembly &amp; export</span></div>
+                <div class="table-cell options"><span class="dots">...</span></div>
+              </div>
+
+              <div class="table-row">
+                <div class="table-cell checkbox"><input type="checkbox" /></div>
+                <div class="table-cell name">Data Cleaning &amp; Feature Engineering Brainstorm</div>
+                <div class="table-cell agent">
+                  <span class="badge"><span class="badge-icon"></span>Researcher</span>
+                </div>
+                <div class="table-cell created">6 Jul 2024</div>
+                <div class="table-cell status"><span class="status-pill complete">Complete</span></div>
+                <div class="table-cell options"><span class="dots">...</span></div>
+              </div>
+
+              <div class="table-row">
+                <div class="table-cell checkbox"><input type="checkbox" /></div>
+                <div class="table-cell name">Data Cleaning &amp; Feature Engineering Brainstorm</div>
+                <div class="table-cell agent">
+                  <span class="badge"><span class="badge-icon"></span>Researcher</span>
+                </div>
+                <div class="table-cell created">6 Jul 2024</div>
+                <div class="table-cell status"><span class="status-pill complete">Complete</span></div>
+                <div class="table-cell options"><span class="dots">...</span></div>
+              </div>
+
+              <div class="table-row">
+                <div class="table-cell checkbox"><input type="checkbox" /></div>
+                <div class="table-cell name">Methodological Frameworks</div>
+                <div class="table-cell agent">
+                  <span class="badge"><span class="badge-icon"></span>Researcher</span>
+                </div>
+                <div class="table-cell created">6 Jul 2024</div>
+                <div class="table-cell status"><span class="status-pill complete">Complete</span></div>
+                <div class="table-cell options"><span class="dots">...</span></div>
+              </div>
+
+              <div class="table-row">
+                <div class="table-cell checkbox"><input type="checkbox" /></div>
+                <div class="table-cell name">Developing Protocols for Scoping, Systematic, and Realist Reviews</div>
+                <div class="table-cell agent">
+                  <span class="badge"><span class="badge-icon"></span>Researcher</span>
+                </div>
+                <div class="table-cell created">6 Jul 2024</div>
+                <div class="table-cell status"><span class="status-pill complete">Complete</span></div>
+                <div class="table-cell options"><span class="dots">...</span></div>
+              </div>
+
+              <div class="table-row">
+                <div class="table-cell checkbox"><input type="checkbox" /></div>
+                <div class="table-cell name">Designing a Rigorous Knowledge Protocol</div>
+                <div class="table-cell agent">
+                  <span class="badge"><span class="badge-icon"></span>Researcher</span>
+                </div>
+                <div class="table-cell created">6 Jul 2024</div>
+                <div class="table-cell status"><span class="status-pill complete">Complete</span></div>
+                <div class="table-cell options"><span class="dots">...</span></div>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script>
+      const dropdownToggles = document.querySelectorAll(".dropdown-toggle");
+
+      dropdownToggles.forEach((toggle) => {
+        toggle.addEventListener("click", (event) => {
+          event.stopPropagation();
+          const targetId = toggle.dataset.dropdown;
+          const dropdown = document.getElementById(targetId);
+          const isOpen = dropdown.classList.contains("open");
+
+          document.querySelectorAll(".dropdown-panel.open").forEach((panel) => {
+            panel.classList.remove("open");
+            panel.previousElementSibling?.setAttribute("aria-expanded", "false");
+          });
+
+          if (!isOpen) {
+            dropdown.classList.add("open");
+            toggle.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      document.addEventListener("click", () => {
+        document.querySelectorAll(".dropdown-panel.open").forEach((panel) => {
+          panel.classList.remove("open");
+          panel.previousElementSibling?.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      document.querySelectorAll(".dropdown-panel").forEach((panel) => {
+        const search = panel.querySelector("input");
+        const items = Array.from(panel.querySelectorAll(".dropdown-item"));
+
+        search.addEventListener("input", (event) => {
+          const query = event.target.value.toLowerCase().trim();
+          items.forEach((item) => {
+            const label = item.dataset.value.toLowerCase();
+            item.style.display = label.includes(query) ? "flex" : "none";
+          });
+        });
+
+        items.forEach((item) => {
+          item.addEventListener("click", () => {
+            panel.querySelectorAll(".dropdown-item").forEach((btn) => btn.classList.remove("active"));
+            item.classList.add("active");
+            const toggle = panel.previousElementSibling;
+            toggle.childNodes[2].nodeValue = ` ${item.dataset.value}`;
+            panel.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
